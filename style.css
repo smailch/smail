@@ -7,11 +7,12 @@ body {
   display: grid;
   justify-content: center;
   align-items: center;
+  min-height: 100vh;
   background-color: white;
   font-family: "Quicksand", sans-serif;
 }
 .result-background {
-  background: url("Smail.jpg") center center / cover no-repeat fixed;
+  background: #000 url("Smail.jpg") center center / contain no-repeat fixed;
 }
 .container {
   position: absolute;
@@ -80,7 +81,7 @@ body {
 .result-container {
   display: none;
   position: absolute;
-  top: 40%;
+  top: 55%;
   left: 50%;
   transform: translate(-50%, -50%);
   -o-transform: translate(-50%, -50%);
@@ -90,8 +91,11 @@ body {
   transition: 0.2s;
 }
 .gif-result {
+  width: 100%;
+  max-width: 220px;
+  display: block;
+  margin: 0 auto 2rem auto;
   border-radius: 10px;
-  margin-bottom: 2rem;
 }
 .result-container h2 {
   font-size: 3.2rem;
